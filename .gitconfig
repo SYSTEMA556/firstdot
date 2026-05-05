@@ -1,0 +1,13 @@
+[user]
+	name = root
+	email = root
+[core]
+	autocrlf = false
+[gui]
+	encoding = utf-8
+[init]
+	defaultBranch = main
+[http]
+	postBuffer = 1048576000
+[credential]
+	helper = cache
